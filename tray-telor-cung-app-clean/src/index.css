@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+  background-color: #F7F6F2;
+  color: #1c1917;
+}
+
+/* Sembunyikan form & tombol tambah/hapus saat login sebagai Viewer */
+.ttc-viewer-mode main form,
+.ttc-viewer-mode main button[type="submit"],
+.ttc-viewer-mode main button:has(svg.lucide-trash-2),
+.ttc-viewer-mode main button:has(svg.lucide-plus) {
+  display: none !important;
+}
