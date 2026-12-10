@@ -3,7 +3,7 @@ import { signInWithEmailAndPassword } from 'firebase/auth';
 import { auth } from '../firebase';
 import { Lock, Mail, LogIn, AlertCircle } from 'lucide-react';
 
-export default function LoginScreen() {
+export default function LoginScreen({ logoUrl }) {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
@@ -38,7 +38,7 @@ export default function LoginScreen() {
         <div className="text-center mb-7">
           <div className="inline-flex items-center justify-center bg-white rounded-2xl p-2 shadow-xl border border-amber-500/30 mb-4">
             <img
-              src="/logo.png"
+              src={logoUrl}
               alt="Logo Tray Telor CUNG"
               className="w-36 h-36 object-contain rounded-xl"
             />
